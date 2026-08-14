@@ -1,0 +1,217 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/clementcombier/ontologies/2026/7/untitled-ontology-8/"
+     xml:base="http://www.semanticweb.org/clementcombier/ontologies/2026/7/untitled-ontology-8/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes">
+        <owl:versionIRI rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes/v0.1.0"/>
+        <owl:imports rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <owl:imports rdf:resource="http://www.w3.org/ns/prov-o-20130430"/>
+        <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-01-19</dcterms:created>
+        <dcterms:creator>Clément Combier, Johann Bourcier, Jose Enrique Armendariz-Inigo, Adel Noureddine</dcterms:creator>
+        <dcterms:description xml:lang="en">An ontology to describe impact monitoring and evaluation activities.</dcterms:description>
+        <dcterms:description xml:lang="es">Una ontología para describir las actividades de seguimiento y evaluación del impacto.</dcterms:description>
+        <dcterms:description xml:lang="fr">Une ontologie pour décrire les activités de suivi et d’évaluation de l’impact.</dcterms:description>
+        <dcterms:modified>2026-08-14</dcterms:modified>
+        <dcterms:title>Monitoring and evaluation Ontology (ME-O)</dcterms:title>
+        <rdfs:comment xml:lang="fr">ATTENTION ! CETTE ONTOLOGIE EST EN PLEINE CONSTRUCTION ! ELLE A ÉTÉ PUBLIÉE EN LIGNE NON PAS POUR ÊTRE UTILISÉE, MAIS POUR ACCÉLÉRER LE PROCESSUS DE DÉVELOPPEMENT ITÉRATIF AVEC LES PARTIES PRENANTES POUR LA THÈSE ! CETTE ONTOLOGIE NE DOIT PAS ÊTRE UTILISÉE POUR L’INSTANT !</rdfs:comment>
+        <rdfs:comment xml:lang="en">WARNING! THIS ONTOLOGY IS UNDER HEAVY CONSTRUCTION! IT HAS BEEN MADE PUBLIC ONLINE NOT FOR USE BUT TO SPEED THE ITERATIVE DEVELOPMENT PROCESS WITH THE PARTIES INVOLVED FOR THE THESIS!
+THIS ONTOLOGY IS NOT TO BE USED AS OF YET!</rdfs:comment>
+        <rdfs:comment xml:lang="es">¡ADVERTENCIA! ESTA ONTOLOGÍA ESTÁ EN CONSTRUCCIÓN INTENSA. HA SIDO PUBLICADA EN LÍNEA NO PARA SU USO, SINO PARA ACELERAR EL PROCESO DE DESARROLLO ITERATIVO CON LAS PARTES INVOLUCRADAS EN LA TESIS.
+¡ESTA ONTOLOGÍA NO DEBE SER UTILIZADA AÚN!</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#composedOf -->
+
+    <owl:ObjectProperty rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#composedOf">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:range rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#hasDataOwner -->
+
+    <owl:ObjectProperty rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#hasDataOwner">
+        <rdfs:domain rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+        <rdfs:range rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#DataOwner"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#hasDataProvider -->
+
+    <owl:ObjectProperty rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#hasDataProvider">
+        <rdfs:domain rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+        <rdfs:range rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#DataProvider"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#dataType -->
+
+    <owl:DatatypeProperty rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#dataType">
+        <rdfs:domain rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#frequency -->
+
+    <owl:DatatypeProperty rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#frequency">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#DataOwner -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#DataOwner"/>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#DataProvider -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#DataProvider"/>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#Evaluation -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Evaluation">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#Impact -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Impact">
+        <rdfs:subClassOf rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#Inputs -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Inputs">
+        <rdfs:subClassOf rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#Monitoring -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Monitoring">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#Outcomes -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Outcomes">
+        <rdfs:subClassOf rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#Outputs -->
+
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Outputs">
+        <rdfs:subClassOf rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
