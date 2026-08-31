@@ -2,5 +2,8 @@
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
     <uri id="Imports Wizard Entry" name="http://www.w3.org/ns/prov-o-20130430" uri="https://www.w3.org/ns/prov-o#"/>
     <uri id="Imports Wizard Entry" name="http://www.w3.org/2004/02/skos/core" uri="https://www.w3.org/2004/02/skos/core"/>
-    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public"/>
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public">
+        <uri id="Automatically generated entry, Timestamp=1788158361322" name="http://www.semanticweb.org/clementcombier/ontologies/2026/7/untitled-ontology-8/" uri="imes.rdf"/>
+        <uri id="Automatically generated entry, Timestamp=1788158361322" name="shadowed:http://www.semanticweb.org/clementcombier/ontologies/2026/7/untitled-ontology-8/" uri="docs/ontologies/imes/imes.rdf"/>
+    </group>
 </catalog>

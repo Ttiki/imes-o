@@ -11,7 +11,7 @@
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:dcterms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes">
-        <owl:versionIRI rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes/v0.1.0"/>
+        <owl:versionIRI rdf:resource="http://blog.clement-combier.com/imes_ontology/ontologies/imes/v0.2.0"/>
         <owl:imports rdf:resource="http://www.w3.org/2004/02/skos/core"/>
         <owl:imports rdf:resource="http://www.w3.org/ns/prov-o-20130430"/>
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-01-19</dcterms:created>
@@ -19,13 +19,14 @@
         <dcterms:description xml:lang="en">An ontology to describe impact monitoring and evaluation activities.</dcterms:description>
         <dcterms:description xml:lang="es">Una ontología para describir las actividades de seguimiento y evaluación del impacto.</dcterms:description>
         <dcterms:description xml:lang="fr">Une ontologie pour décrire les activités de suivi et d’évaluation de l’impact.</dcterms:description>
-        <dcterms:modified>2026-08-14</dcterms:modified>
+        <dcterms:modified>2026-08-31</dcterms:modified>
         <dcterms:title>Monitoring and evaluation Ontology (ME-O)</dcterms:title>
         <rdfs:comment xml:lang="fr">ATTENTION ! CETTE ONTOLOGIE EST EN PLEINE CONSTRUCTION ! ELLE A ÉTÉ PUBLIÉE EN LIGNE NON PAS POUR ÊTRE UTILISÉE, MAIS POUR ACCÉLÉRER LE PROCESSUS DE DÉVELOPPEMENT ITÉRATIF AVEC LES PARTIES PRENANTES POUR LA THÈSE ! CETTE ONTOLOGIE NE DOIT PAS ÊTRE UTILISÉE POUR L’INSTANT !</rdfs:comment>
         <rdfs:comment xml:lang="en">WARNING! THIS ONTOLOGY IS UNDER HEAVY CONSTRUCTION! IT HAS BEEN MADE PUBLIC ONLINE NOT FOR USE BUT TO SPEED THE ITERATIVE DEVELOPMENT PROCESS WITH THE PARTIES INVOLVED FOR THE THESIS!
 THIS ONTOLOGY IS NOT TO BE USED AS OF YET!</rdfs:comment>
         <rdfs:comment xml:lang="es">¡ADVERTENCIA! ESTA ONTOLOGÍA ESTÁ EN CONSTRUCCIÓN INTENSA. HA SIDO PUBLICADA EN LÍNEA NO PARA SU USO, SINO PARA ACELERAR EL PROCESO DE DESARROLLO ITERATIVO CON LAS PARTES INVOLUCRADAS EN LA TESIS.
 ¡ESTA ONTOLOGÍA NO DEBE SER UTILIZADA AÚN!</rdfs:comment>
+        <owl:versionInfo>v0.2.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -176,7 +177,9 @@ THIS ONTOLOGY IS NOT TO BE USED AS OF YET!</rdfs:comment>
 
     <!-- http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator -->
 
-    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator"/>
+    <owl:Class rdf:about="http://blog.clement-combier.com/imes_ontology/ontologies/imes#Indicator">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    </owl:Class>
     
 
 
